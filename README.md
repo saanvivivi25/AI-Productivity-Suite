@@ -1,4 +1,4 @@
-# 🤖 AI Productivity Suite
+#  AI Productivity Suite
 
 An AI-powered productivity application developed using **Streamlit**, **Google Gemini API**, **SQLite**, and **Pandas**.
 
